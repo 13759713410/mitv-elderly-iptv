@@ -11,7 +11,7 @@
   "安多卫视"
  ],
  "stats": {
-  "blocked": 44,
+  "blocked": 40,
   "dropped_4k": 45,
   "slate": 0
  },
@@ -88,7 +88,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000122.m3u8",
-     "ok"
+     "fail"
     ]
    ]
   },
@@ -215,6 +215,11 @@
    "name": "CCTV3 综艺",
    "lines": [
     [
+     "vbskycn",
+     "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv3hd.m3u8",
      "ok"
@@ -227,11 +232,6 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://175.8.28.207:9999/tsfile/live/0003_1.m3u8",
      "fail"
     ]
    ]
@@ -622,7 +622,7 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv17",
-     "fail"
+     "ok"
     ]
    ]
   },
@@ -711,7 +711,7 @@
     [
      "vbskycn",
      "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
@@ -761,6 +761,11 @@
    "name": "天津卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
+    [
      "iptv-org",
      "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8",
      "fail"
@@ -773,11 +778,6 @@
     [
      "suxuang",
      "http://148.135.93.213/live.php?id=天津卫视",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://112.27.235.94:8000/hls/42/index.m3u8",
      "fail"
     ]
    ]
@@ -804,7 +804,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000108.m3u8",
-     "ok"
+     "fail"
     ]
    ]
   },
@@ -814,8 +814,8 @@
    "lines": [
     [
      "vbskycn",
-     "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-     "fail"
+     "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
+     "ok"
     ],
     [
      "suxuang",
@@ -877,7 +877,7 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=lnws",
-     "fail"
+     "ok"
     ],
     [
      "suxuang",
@@ -1158,7 +1158,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000473.m3u8",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
@@ -1361,7 +1361,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000118.m3u8",
-     "ok"
+     "fail"
     ]
    ]
   },
@@ -1456,7 +1456,7 @@
     [
      "vbskycn",
      "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
-     "fail"
+     "ok"
     ],
     [
      "iptv-org",
@@ -1466,7 +1466,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-     "ok"
+     "fail"
     ]
    ]
   },
