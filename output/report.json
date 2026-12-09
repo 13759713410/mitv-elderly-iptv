@@ -11,7 +11,7 @@
   "安多卫视"
  ],
  "stats": {
-  "blocked": 55,
+  "blocked": 51,
   "dropped_4k": 45,
   "slate": 0
  },
@@ -170,7 +170,7 @@
     [
      "iptv-org",
      "http://69.30.245.50/live/cctv1.m3u8",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
@@ -371,6 +371,11 @@
    "name": "CCTV8 电视剧",
    "lines": [
     [
+     "vbskycn",
+     "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv8hd.m3u8",
      "ok"
@@ -383,11 +388,6 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://175.8.28.207:9999/tsfile/live/0008_1.m3u8",
      "fail"
     ]
    ]
@@ -658,7 +658,7 @@
    "lines": [
     [
      "vbskycn",
-     "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
+     "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
      "ok"
     ],
     [
@@ -995,6 +995,11 @@
    "name": "江西卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
+    [
      "iptv-org",
      "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8",
      "fail"
@@ -1007,11 +1012,6 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=jxws",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://101.35.240.114:88/live.php?id=江西卫视",
      "fail"
     ]
    ]
@@ -1275,6 +1275,11 @@
    "group": "卫视",
    "name": "西藏卫视",
    "lines": [
+    [
+     "vbskycn",
+     "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
     [
      "iptv-org",
      "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
