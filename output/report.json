@@ -11,7 +11,7 @@
   "安多卫视"
  ],
  "stats": {
-  "blocked": 51,
+  "blocked": 54,
   "dropped_4k": 45,
   "slate": 0
  },
@@ -475,6 +475,11 @@
    "name": "CCTV12 社会与法",
    "lines": [
     [
+     "vbskycn",
+     "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv12hd.m3u8",
      "ok"
@@ -487,11 +492,6 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://175.8.28.207:9999/tsfile/live/0012_1.m3u8",
      "fail"
     ]
    ]
@@ -658,7 +658,7 @@
    "lines": [
     [
      "vbskycn",
-     "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+     "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
      "ok"
     ],
     [
@@ -742,7 +742,7 @@
     [
      "iptv-org",
      "http://go.bkpcp.top/mg/bjws",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
@@ -1276,11 +1276,6 @@
    "name": "西藏卫视",
    "lines": [
     [
-     "vbskycn",
-     "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
-     "ok"
-    ],
-    [
      "iptv-org",
      "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
      "ok"
@@ -1325,7 +1320,7 @@
     [
      "vbskycn",
      "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-     "ok"
+     "fail"
     ],
     [
      "iptv-org",
@@ -1455,7 +1450,7 @@
    "lines": [
     [
      "vbskycn",
-     "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+     "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
      "ok"
     ],
     [
