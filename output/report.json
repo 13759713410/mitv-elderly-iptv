@@ -11,7 +11,7 @@
   "安多卫视"
  ],
  "stats": {
-  "blocked": 55,
+  "blocked": 58,
   "dropped_4k": 44,
   "slate": 0
  },
@@ -88,7 +88,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000122.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
@@ -215,6 +215,11 @@
    "name": "CCTV3 综艺",
    "lines": [
     [
+     "vbskycn",
+     "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv3hd.m3u8",
      "ok"
@@ -227,11 +232,6 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://175.8.28.207:9999/tsfile/live/0003_1.m3u8",
      "fail"
     ]
    ]
@@ -258,7 +258,7 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv4",
-     "ok"
+     "fail"
     ]
    ]
   },
@@ -266,6 +266,11 @@
    "group": "央视",
    "name": "CCTV5 体育",
    "lines": [
+    [
+     "vbskycn",
+     "http://gmxw.7766.org:808/hls/93/index.m3u8",
+     "ok"
+    ],
     [
      "suxuang",
      "http://101.35.240.114:88/live.php?id=CCTV5",
@@ -280,11 +285,6 @@
      "suxuang",
      "http://175.8.28.207:9999/tsfile/live/0005_1.m3u8",
      "fail"
-    ],
-    [
-     "suxuang",
-     "http://t.061899.xyz/tl/tl.php?id=cctv5",
-     "fail"
     ]
    ]
   },
@@ -292,11 +292,6 @@
    "group": "央视",
    "name": "CCTV5+ 体育赛事",
    "lines": [
-    [
-     "vbskycn",
-     "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-     "ok"
-    ],
     [
      "iptv-org",
      "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
@@ -310,6 +305,11 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv5p",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://112.27.235.94:8000/hls/6/index.m3u8",
      "fail"
     ]
    ]
@@ -596,7 +596,7 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv16",
-     "ok"
+     "fail"
     ]
    ]
   },
@@ -813,11 +813,6 @@
    "name": "山西卫视",
    "lines": [
     [
-     "vbskycn",
-     "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-     "fail"
-    ],
-    [
      "suxuang",
      "http://148.135.93.213/live.php?id=山西卫视",
      "fail"
@@ -839,11 +834,6 @@
    "name": "内蒙古卫视",
    "lines": [
     [
-     "vbskycn",
-     "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-     "ok"
-    ],
-    [
      "iptv-org",
      "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
      "fail"
@@ -857,6 +847,11 @@
      "suxuang",
      "http://101.35.240.114:88/live.php?id=内蒙古卫视",
      "fail"
+    ],
+    [
+     "suxuang",
+     "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+     "ok"
     ]
    ]
   },
@@ -1158,7 +1153,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000473.m3u8",
-     "fail"
+     "ok"
     ],
     [
      "suxuang",
@@ -1276,11 +1271,6 @@
    "name": "西藏卫视",
    "lines": [
     [
-     "vbskycn",
-     "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
-     "ok"
-    ],
-    [
      "iptv-org",
      "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
      "ok"
@@ -1301,6 +1291,11 @@
    "group": "卫视",
    "name": "甘肃卫视",
    "lines": [
+    [
+     "vbskycn",
+     "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+     "ok"
+    ],
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=gsws",
@@ -1361,7 +1356,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000118.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
@@ -1461,7 +1456,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
