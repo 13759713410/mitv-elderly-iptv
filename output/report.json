@@ -11,7 +11,7 @@
   "安多卫视"
  ],
  "stats": {
-  "blocked": 58,
+  "blocked": 57,
   "dropped_4k": 44,
   "slate": 0
  },
@@ -88,7 +88,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000122.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
@@ -215,11 +215,6 @@
    "name": "CCTV3 综艺",
    "lines": [
     [
-     "vbskycn",
-     "http://gmxw.7766.org:808/hls/91/index.m3u8",
-     "ok"
-    ],
-    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv3hd.m3u8",
      "ok"
@@ -232,6 +227,11 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://175.8.28.207:9999/tsfile/live/0003_1.m3u8",
      "fail"
     ]
    ]
@@ -293,11 +293,6 @@
    "name": "CCTV5+ 体育赛事",
    "lines": [
     [
-     "vbskycn",
-     "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-     "ok"
-    ],
-    [
      "iptv-org",
      "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
      "fail"
@@ -310,6 +305,11 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv5p",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://112.27.235.94:8000/hls/6/index.m3u8",
      "fail"
     ]
    ]
@@ -371,6 +371,11 @@
    "name": "CCTV8 电视剧",
    "lines": [
     [
+     "vbskycn",
+     "http://gmxw.7766.org:808/hls/96/index.m3u8",
+     "fail"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv8hd.m3u8",
      "ok"
@@ -383,11 +388,6 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://175.8.28.207:9999/tsfile/live/0008_1.m3u8",
      "fail"
     ]
    ]
@@ -658,7 +658,7 @@
    "lines": [
     [
      "vbskycn",
-     "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+     "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
      "ok"
     ],
     [
@@ -710,7 +710,7 @@
    "lines": [
     [
      "vbskycn",
-     "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+     "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
      "ok"
     ],
     [
@@ -725,8 +725,8 @@
     ],
     [
      "suxuang",
-     "https://zby.130519.xyz/PLTV/11/224/3221225725/index.m3u8",
-     "fail"
+     "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+     "ok"
     ]
    ]
   },
@@ -742,7 +742,7 @@
     [
      "iptv-org",
      "http://go.bkpcp.top/mg/bjws",
-     "fail"
+     "ok"
     ],
     [
      "suxuang",
@@ -851,7 +851,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000110.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
@@ -938,6 +938,11 @@
    "name": "安徽卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://gmxw.7766.org:808/hls/40/index.m3u8",
+     "fail"
+    ],
+    [
      "iptv-org",
      "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
      "ok"
@@ -950,11 +955,6 @@
     [
      "suxuang",
      "http://101.35.240.114:88/live.php?id=安徽卫视",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://112.27.235.94:8000/hls/26/index.m3u8",
      "fail"
     ]
    ]
@@ -1153,7 +1153,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000473.m3u8",
-     "fail"
+     "ok"
     ],
     [
      "suxuang",
@@ -1271,6 +1271,11 @@
    "name": "西藏卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
+    [
      "iptv-org",
      "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
      "ok"
@@ -1356,7 +1361,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000118.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
@@ -1386,6 +1391,11 @@
    "name": "深圳卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://gmxw.7766.org:808/hls/45/index.m3u8",
+     "fail"
+    ],
+    [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/szhd.m3u8",
      "fail"
@@ -1398,11 +1408,6 @@
     [
      "suxuang",
      "http://112.27.235.94:8000/hls/33/index.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8",
      "fail"
     ]
    ]
@@ -1456,7 +1461,7 @@
     [
      "suxuang",
      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-     "fail"
+     "ok"
     ]
    ]
   },
