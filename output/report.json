@@ -11,8 +11,8 @@
   "安多卫视"
  ],
  "stats": {
-  "blocked": 57,
-  "dropped_4k": 44,
+  "blocked": 56,
+  "dropped_4k": 45,
   "slate": 0
  },
  "channels": [
@@ -579,6 +579,11 @@
    "name": "CCTV16 奥林匹克",
    "lines": [
     [
+     "vbskycn",
+     "http://gmxw.7766.org:808/hls/169/index.m3u8",
+     "fail"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv16hd.m3u8",
      "fail"
@@ -591,11 +596,6 @@
     [
      "suxuang",
      "http://p.ytelc.com/169l/0/cctv.php?id=cctv16",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://t.061899.xyz/tl/tl.php?id=cctv16",
      "fail"
     ]
    ]
@@ -710,7 +710,7 @@
    "lines": [
     [
      "vbskycn",
-     "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+     "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
      "ok"
     ],
     [
@@ -725,8 +725,8 @@
     ],
     [
      "suxuang",
-     "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-     "ok"
+     "https://zby.130519.xyz/PLTV/11/224/3221225725/index.m3u8",
+     "fail"
     ]
    ]
   },
@@ -834,6 +834,11 @@
    "name": "内蒙古卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+     "ok"
+    ],
+    [
      "iptv-org",
      "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
      "fail"
@@ -847,11 +852,6 @@
      "suxuang",
      "http://101.35.240.114:88/live.php?id=内蒙古卫视",
      "fail"
-    ],
-    [
-     "suxuang",
-     "http://120.76.248.139/live/bfgd/4200000110.m3u8",
-     "ok"
     ]
    ]
   },
@@ -938,11 +938,6 @@
    "name": "安徽卫视",
    "lines": [
     [
-     "vbskycn",
-     "http://gmxw.7766.org:808/hls/40/index.m3u8",
-     "fail"
-    ],
-    [
      "iptv-org",
      "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
      "ok"
@@ -955,6 +950,11 @@
     [
      "suxuang",
      "http://101.35.240.114:88/live.php?id=安徽卫视",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://112.27.235.94:8000/hls/26/index.m3u8",
      "fail"
     ]
    ]
@@ -1219,11 +1219,6 @@
    "name": "贵州卫视",
    "lines": [
     [
-     "iptv-org",
-     "http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU",
-     "fail"
-    ],
-    [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=gzws",
      "fail"
@@ -1236,6 +1231,11 @@
     [
      "suxuang",
      "http://112.27.235.94:8000/hls/46/index.m3u8",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "https://zby.130519.xyz/PLTV/11/224/3221226173/index.m3u8",
      "fail"
     ]
    ]
@@ -1391,11 +1391,6 @@
    "name": "深圳卫视",
    "lines": [
     [
-     "vbskycn",
-     "http://gmxw.7766.org:808/hls/45/index.m3u8",
-     "fail"
-    ],
-    [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/szhd.m3u8",
      "fail"
@@ -1409,6 +1404,11 @@
      "suxuang",
      "http://112.27.235.94:8000/hls/33/index.m3u8",
      "fail"
+    ],
+    [
+     "suxuang",
+     "https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8",
+     "fail"
     ]
    ]
   },
@@ -1419,7 +1419,7 @@
     [
      "suxuang",
      "http://e2.woc.iiiya.cn:28888/rtp/239.61.2.11:8060",
-     "fail"
+     "ok"
     ],
     [
      "suxuang",
