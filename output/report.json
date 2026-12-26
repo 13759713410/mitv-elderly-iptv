@@ -267,11 +267,6 @@
    "name": "CCTV5 体育",
    "lines": [
     [
-     "vbskycn",
-     "http://gmxw.7766.org:808/hls/93/index.m3u8",
-     "fail"
-    ],
-    [
      "suxuang",
      "http://101.35.240.114:88/live.php?id=CCTV5",
      "fail"
@@ -284,6 +279,11 @@
     [
      "suxuang",
      "http://175.8.28.207:9999/tsfile/live/0005_1.m3u8",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://t.061899.xyz/tl/tl.php?id=cctv5",
      "fail"
     ]
    ]
@@ -371,11 +371,6 @@
    "name": "CCTV8 电视剧",
    "lines": [
     [
-     "vbskycn",
-     "http://gmxw.7766.org:808/hls/96/index.m3u8",
-     "fail"
-    ],
-    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv8hd.m3u8",
      "ok"
@@ -388,6 +383,11 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://175.8.28.207:9999/tsfile/live/0008_1.m3u8",
      "fail"
     ]
    ]
@@ -513,7 +513,7 @@
     [
      "iptv-org",
      "http://go.bkpcp.top/mg/cctv13",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
@@ -553,11 +553,6 @@
    "name": "CCTV15 音乐",
    "lines": [
     [
-     "vbskycn",
-     "http://gmxw.7766.org:808/hls/102/index.m3u8",
-     "fail"
-    ],
-    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv15hd.m3u8",
      "ok"
@@ -570,6 +565,11 @@
     [
      "suxuang",
      "http://p.ytelc.com/169l/0/cctv.php?id=cctv15",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://175.8.28.207:9999/tsfile/live/0001_1.m3u8",
      "fail"
     ]
    ]
@@ -742,7 +742,7 @@
     [
      "iptv-org",
      "http://go.bkpcp.top/mg/bjws",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
@@ -815,7 +815,7 @@
     [
      "vbskycn",
      "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-     "fail"
+     "ok"
     ],
     [
      "suxuang",
@@ -940,7 +940,7 @@
     [
      "vbskycn",
      "http://gmxw.7766.org:808/hls/40/index.m3u8",
-     "ok"
+     "fail"
     ],
     [
      "iptv-org",
@@ -1292,6 +1292,11 @@
    "name": "甘肃卫视",
    "lines": [
     [
+     "vbskycn",
+     "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+     "fail"
+    ],
+    [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=gsws",
      "fail"
@@ -1440,7 +1445,7 @@
    "lines": [
     [
      "vbskycn",
-     "https://srs.iyb983.cn/video/CYS/index.m3u8",
+     "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
      "ok"
     ],
     [
