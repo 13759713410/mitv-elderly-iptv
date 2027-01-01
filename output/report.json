@@ -215,6 +215,11 @@
    "name": "CCTV3 综艺",
    "lines": [
     [
+     "vbskycn",
+     "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail"
+    ],
+    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv3hd.m3u8",
      "ok"
@@ -227,11 +232,6 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://175.8.28.207:9999/tsfile/live/0003_1.m3u8",
      "fail"
     ]
    ]
@@ -293,6 +293,11 @@
    "name": "CCTV5+ 体育赛事",
    "lines": [
     [
+     "vbskycn",
+     "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "ok"
+    ],
+    [
      "iptv-org",
      "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
      "fail"
@@ -305,11 +310,6 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv5p",
-     "fail"
-    ],
-    [
-     "suxuang",
-     "http://112.27.235.94:8000/hls/6/index.m3u8",
      "fail"
     ]
    ]
@@ -371,11 +371,6 @@
    "name": "CCTV8 电视剧",
    "lines": [
     [
-     "vbskycn",
-     "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-     "fail"
-    ],
-    [
      "iptv-org",
      "http://74.91.26.218:82/live/cctv8hd.m3u8",
      "ok"
@@ -388,6 +383,11 @@
     [
      "suxuang",
      "http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8",
+     "fail"
+    ],
+    [
+     "suxuang",
+     "http://175.8.28.207:9999/tsfile/live/0008_1.m3u8",
      "fail"
     ]
    ]
@@ -596,7 +596,7 @@
     [
      "suxuang",
      "http://t.061899.xyz/tl/tl.php?id=cctv16",
-     "ok"
+     "fail"
     ]
    ]
   },
@@ -1600,7 +1600,7 @@
     [
      "suxuang",
      "http://8.138.7.223/tv/cwjd.php",
-     "ok"
+     "fail"
     ],
     [
      "suxuang",
